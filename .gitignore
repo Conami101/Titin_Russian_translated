@@ -1,0 +1,22 @@
+# Временные файлы
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Папки зависимостей и кэша
+node_modules/
+__pycache__/
+.cache/
+.vscode/
+.idea/
+
+# Файлы, которые не нужно публиковать
+*.zip
+*.rar
+*.7z
